@@ -1,0 +1,7 @@
+{
+  "name": "UnityPass: Event Discovery & Management",
+  "description": "A high-fidelity event discovery and secure entry management application featuring real-time ticketing, digital QR passes, and administrative scanning tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
